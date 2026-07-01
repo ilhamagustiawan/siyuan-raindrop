@@ -1,7 +1,7 @@
 {
-  "name": "plugin-sample",
-  "author": "Vanessa",
-  "url": "https://github.com/siyuan-note/plugin-sample",
+  "name": "siyuan-raindrop",
+  "author": "agustiawan",
+  "url": "https://github.com/agustiawan/siyuan-raindrop",
   "version": "0.4.8",
   "minAppVersion": "3.7.0",
   "kernels": [
@@ -34,12 +34,12 @@
   ],
   "disabledInPublish": false,
   "displayName": {
-    "default": "Plugin Sample",
-    "zh-CN": "插件示例"
+    "default": "SiYuan Raindrop",
+    "zh-CN": "SiYuan Raindrop"
   },
   "description": {
-    "default": "This is a plugin development sample",
-    "zh-CN": "这是一个插件开发示例"
+    "default": "Import and sync Raindrop.io bookmarks",
+    "zh-CN": "导入并同步 Raindrop.io 书签"
   },
   "readme": {
     "default": "README.md",
@@ -54,8 +54,8 @@
     ]
   },
   "keywords": [
-    "开发者参考",
-    "developer reference",
-    "示例插件"
+    "raindrop",
+    "bookmark",
+    "sync"
   ]
 }

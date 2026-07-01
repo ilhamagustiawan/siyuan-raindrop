@@ -3,9 +3,11 @@ node_modules
 .DS_Store
 .eslintcache
 .dprint
+.pnpm-store
 dist
 package.zip
 index.css
 index.js
 kernel.js
 /i18n
+vendor/
